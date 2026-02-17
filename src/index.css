@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-lik-green: #064e3b;
+  /* Emerald 900 - Primary Background */
+  --color-lik-gold: #fbbf24;
+  /* Amber 400 - Primary Accent */
+  --color-lik-gold-light: #fef3c7;
+  /* Amber 100 - Light Text/Bg */
+  --color-lik-gold-premium: #f59e0b;
+  /* Amber 500 - Interactions */
+
+  /* Text and Backgrounds */
+  --color-lik-white: #ecfdf5;
+  /* Emerald 50 - Main Page Background */
+  --color-lik-green-dark: #022c22;
+  /* Emerald 950 - Dark Text */
+
+  /* Secondary */
+  --color-lik-teal: #115e59;
+  /* Teal 800 */
+  --color-lik-emerald: #022c22;
+  /* Emerald 950 */
+
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Montserrat', sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-lik-white text-lik-green-dark font-sans;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display font-bold text-lik-green;
+  }
+}
+
+/* Custom Scrollbar for a premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #ecfdf5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #064e3b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #065f46;
+}
